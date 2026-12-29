@@ -8,8 +8,9 @@
 
 <div dir="rtl">
 
+<!-- GitHub به id تیترها پیشوند user-content- می‌دهد؛ لینک به id واقعی روی صفحهٔ پروفایل مستقیم و درست اسکرول می‌کند. -->
 <p align="center">
-  <sub><a href="README.md">English</a> · <a href="#projects">پروژه‌ها</a> · <a href="#toolbox">جعبه‌ابزار</a></sub>
+  <sub><a href="README.md">English</a> · <a href="#user-content-projects">پروژه‌ها</a> · <a href="#user-content-toolbox">جعبه‌ابزار</a></sub>
 </p>
 
 <p align="center">

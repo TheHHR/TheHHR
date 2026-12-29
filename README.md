@@ -11,8 +11,9 @@
   Everything here is local-first: your data stays on your device, in files you own.
 </p>
 
+<!-- GitHub renders heading ids with a "user-content-" prefix; linking to the real id scrolls natively (plain #projects links don't scroll on profile pages). -->
 <p align="center">
-  <sub><a href="README.fa.md">فارسی</a> · <a href="#projects">Projects</a> · <a href="#toolbox">Toolbox</a></sub>
+  <sub><a href="README.fa.md">فارسی</a> · <a href="#user-content-projects">Projects</a> · <a href="#user-content-toolbox">Toolbox</a></sub>
 </p>
 
 <h2 align="center" id="projects">Projects</h2>
