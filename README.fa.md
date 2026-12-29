@@ -6,11 +6,11 @@
   </picture>
 </div>
 
+<div dir="rtl">
+
 <p align="center">
   <sub><a href="README.md">English</a> · <a href="#projects">پروژه‌ها</a> · <a href="#toolbox">جعبه‌ابزار</a></sub>
 </p>
-
-<div dir="rtl">
 
 <p align="center">
   من <b>TheHHR</b> هستم — اپ‌های اندروید رو با Kotlin و Jetpack Compose می‌سازم.<br>
